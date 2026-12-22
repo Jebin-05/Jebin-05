@@ -40,7 +40,7 @@
   <rect x="597.42" y="220.00" width="16.65" height="0.00" fill="#8957E5" rx="2" />
   <rect x="618.06" y="220.00" width="16.65" height="0.00" fill="#8957E5" rx="2" />
   <rect x="638.71" y="220.00" width="16.65" height="0.00" fill="#8957E5" rx="2" />
-  <rect x="659.35" y="220.00" width="16.65" height="0.00" fill="#8957E5" rx="2" />
+  <rect x="659.35" y="214.67" width="16.65" height="5.33" fill="#8957E5" rx="2" />
   <text x="48.32" y="232" font-family="Segoe UI, sans-serif" font-size="8" fill="#C9D1D9" text-anchor="middle">22</text>
   <text x="68.97" y="232" font-family="Segoe UI, sans-serif" font-size="8" fill="#C9D1D9" text-anchor="middle">23</text>
   <text x="89.61" y="232" font-family="Segoe UI, sans-serif" font-size="8" fill="#C9D1D9" text-anchor="middle">24</text>
